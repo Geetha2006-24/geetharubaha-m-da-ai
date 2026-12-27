@@ -1,16 +1,16 @@
-\# PayWave Hyderabad – Business Understanding
+# PayWave Hyderabad – Business Understanding
 
 
 
-\*\*Dataset ID:\*\* T22  
+**Dataset ID:** T22  
 
-\*\*Trainee ID:\*\* AF05384264  
+**Trainee ID:** AF05384264  
 
-\*\*Company:\*\* PayWave Digital Payments Pvt. Ltd.
+**Company:** PayWave Digital Payments Pvt. Ltd.
 
 
 
-\## 1. About PayWave
+## 1. About PayWave
 
 
 
@@ -22,41 +22,41 @@ The company earns money through MDR fees from merchants. It also gives cashback 
 
 
 
-\## 2. PayWave Business Story
+## 2. PayWave Business Story
 
 
 
-1\. A user downloads PayWave and registers. Their details are stored in the users table.
+1. A user downloads PayWave and registers. Their details are stored in the users table.
 
-2\. If the user joins through a campaign, the campaign is connected using the campaigns table.
+2. If the user joins through a campaign, the campaign is connected using the campaigns table.
 
-3\. When the user pays a shop, the payment details are stored in the transactions table.
+3. When the user pays a shop, the payment details are stored in the transactions table.
 
-4\. The transactions table connects the payment with the user and merchant.
+4. The transactions table connects the payment with the user and merchant.
 
-5\. If the user requests a refund, the refund details are stored in the refunds table.
+5. If the user requests a refund, the refund details are stored in the refunds table.
 
-6\. PayWave analyses these tables to understand payments, refunds, cashback and user activity.
-
-
-
-\## 3. Main Database Tables
+6. PayWave analyses these tables to understand payments, refunds, cashback and user activity.
 
 
 
-\- users – Stores registered user details.
-
-\- merchants – Stores shop and business details.
-
-\- campaigns – Stores cashback campaign details.
-
-\- transactions – Stores all payment attempts.
-
-\- refunds – Stores refund details.
+## 3. Main Database Tables
 
 
 
-\## 4. Table Relationships
+- users – Stores registered user details.
+
+- merchants – Stores shop and business details.
+
+- campaigns – Stores cashback campaign details.
+
+- transactions – Stores all payment attempts.
+
+- refunds – Stores refund details.
+
+
+
+## 4. Table Relationships
 
 
 
@@ -68,21 +68,21 @@ These tables are connected using primary keys and foreign keys. These relationsh
 
 
 
-\- USERS.user\_id → TRANSACTIONS.user\_id
+- USERS.user\_id → TRANSACTIONS.user\_id
 
-\- MERCHANTS.merchant\_id → TRANSACTIONS.merchant\_id
+- MERCHANTS.merchant\_id → TRANSACTIONS.merchant\_id
 
-\- CAMPAIGNS.campaign\_id → USERS.signup\_campaign
+- CAMPAIGNS.campaign\_id → USERS.signup\_campaign
 
-\- CAMPAIGNS.campaign\_id → TRANSACTIONS.campaign\_id
+- CAMPAIGNS.campaign\_id → TRANSACTIONS.campaign\_id
 
-\- TRANSACTIONS.txn\_id → REFUNDS.txn\_id
+- TRANSACTIONS.txn\_id → REFUNDS.txn\_id
 
-\- USERS.user\_id → USERS.referred\_by
+- USERS.user\_id → USERS.referred\_by
 
 
 
-!\[PayWave Table Relationship Diagram](PayWave\_Table\_Relationship.png)
+![PayWave Table Relationship Diagram](PayWave\_Table\_Relationship.png)
 
 
 
